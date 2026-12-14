@@ -36,7 +36,7 @@ DEBUG = '1' # 调试模式
 
 ### 开机自启
 
-Windows: NSSM 或者计划任务实现开启自启  
+Windows: NSSM 或者计划任务  
 Linux: systemd  
 macOS: luncherd  
 Android: Magisk/KernelSU service.d~~一般安卓设备也不关机吧,本程序没那么容易被系统杀掉~~
@@ -57,4 +57,4 @@ deploy.py 是 PC 一键部署到安卓设备的,脚本附带一些简陋的管�
 cargo build --release
 ```
 
-编译后文件在 `target/release` 如需要其他平台请自行交叉编译.
+编译后成品一般在在 `target/release` 如需要其他平台请自行交叉编译.
